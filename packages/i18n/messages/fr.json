@@ -1,0 +1,17 @@
+{
+  "common": {
+    "appName": "Fullstack Starter",
+    "error": "Une erreur inattendue est survenue.",
+    "loading": "Chargement…",
+    "retry": "Réessayer"
+  },
+  "health": {
+    "checking": "Vérification de l'API…",
+    "down": "L'API ne répond pas.",
+    "ok": "API et base de données connectées."
+  },
+  "notFound": {
+    "title": "Page introuvable.",
+    "home": "Retour à l'accueil"
+  }
+}

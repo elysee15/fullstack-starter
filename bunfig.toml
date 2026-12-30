@@ -1,0 +1,3 @@
+[install]
+# Metro (Expo) resolves packages more reliably with a hoisted node_modules.
+linker = "hoisted"

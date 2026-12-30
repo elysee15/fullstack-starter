@@ -1,0 +1,23 @@
+{
+  "name": "@starter/api",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@starter/auth": "workspace:*",
+    "@starter/db": "workspace:*",
+    "@trpc/server": "catalog:",
+    "drizzle-orm": "^0.45.4",
+    "superjson": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "typescript": "catalog:"
+  }
+}

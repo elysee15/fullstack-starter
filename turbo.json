@@ -1,0 +1,21 @@
+{
+  "$schema": "https://turborepo.com/schema.json",
+  "ui": "tui",
+  "globalDependencies": ["tsconfig.base.json"],
+  "tasks": {
+    "dev": {
+      "cache": false,
+      "persistent": true
+    },
+    "build": {
+      "env": ["APP_URL", "AUTH_SECRET", "DATABASE_URL", "LOG_LEVEL", "SKIP_ENV_VALIDATION"],
+      "outputs": [".next/**", "!.next/cache/**"]
+    },
+    "transit": {
+      "dependsOn": ["^transit"]
+    },
+    "typecheck": {
+      "dependsOn": ["transit"]
+    }
+  }
+}

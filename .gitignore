@@ -1,0 +1,23 @@
+node_modules
+.turbo
+.DS_Store
+*.pem
+*.log
+*.tsbuildinfo
+
+# next.js
+.next
+next-env.d.ts
+
+# expo
+.expo
+expo-env.d.ts
+/apps/mobile/ios
+/apps/mobile/android
+dist
+
+# env files
+.env*
+!.env.example
+
+.vercel

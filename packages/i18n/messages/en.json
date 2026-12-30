@@ -1,0 +1,17 @@
+{
+  "common": {
+    "appName": "Fullstack Starter",
+    "error": "An unexpected error occurred.",
+    "loading": "Loading…",
+    "retry": "Try again"
+  },
+  "health": {
+    "checking": "Checking the API…",
+    "down": "The API is not responding.",
+    "ok": "API and database connected."
+  },
+  "notFound": {
+    "title": "Page not found.",
+    "home": "Back to home"
+  }
+}

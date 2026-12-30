@@ -1,0 +1,22 @@
+{
+  "name": "@starter/auth",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "generate": "auth generate --config auth-cli.ts --output ../db/src/auth-schema.ts --yes",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@better-auth/expo": "catalog:",
+    "@starter/db": "workspace:*",
+    "better-auth": "catalog:"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "auth": "^1.7.32",
+    "typescript": "catalog:"
+  }
+}
