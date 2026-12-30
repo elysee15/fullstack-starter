@@ -52,3 +52,7 @@ No value is inlined, so one image serves every environment. Run `bun run db:migr
 
 Working rules: [AGENTS.md](AGENTS.md). Reasoning: [docs/architecture.md](docs/architecture.md) and
 [docs/decisions/](docs/decisions/).
+
+## License
+
+[MIT](LICENSE). Parts are adapted from create-t3-turbo, also MIT: keep both copyright lines.
