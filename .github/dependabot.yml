@@ -1,6 +1,6 @@
 version: 2
 updates:
-  - package-ecosystem: npm
+  - package-ecosystem: bun
     directory: /
     schedule:
       interval: weekly
@@ -9,6 +9,19 @@ updates:
     groups:
       minor-and-patch:
         update-types: [minor, patch]
+    # Upgraded by hand, together with the Expo SDK (docs/decisions/0002-versions-epinglees.md).
+    ignore:
+      - dependency-name: "expo"
+      - dependency-name: "expo-*"
+      - dependency-name: "react"
+      - dependency-name: "react-dom"
+      - dependency-name: "react-native"
+      - dependency-name: "react-native-*"
+      - dependency-name: "@types/react"
+      - dependency-name: "@types/react-dom"
+      - dependency-name: "nativewind"
+      - dependency-name: "lightningcss"
+      - dependency-name: "typescript"
   - package-ecosystem: github-actions
     directory: /
     schedule:

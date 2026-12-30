@@ -1,7 +1,7 @@
 amends "package://github.com/jdx/hk/releases/download/v2.13.0/hk@2.13.0#/Config.pkl"
 import "package://github.com/jdx/hk/releases/download/v2.13.0/hk@2.13.0#/Builtins.pkl"
 
-// Spec §12.1: format + lint fix on staged files, commitlint on the message,
+// Format + lint fix on staged files, commitlint on the message,
 // typecheck before push. Build and Docker run in CI.
 
 local fix_steps = new Mapping<String, Step> {
