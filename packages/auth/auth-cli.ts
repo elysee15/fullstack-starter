@@ -3,6 +3,6 @@ import { initAuth } from "./src/index";
 
 export const auth = initAuth({
   baseUrl: "http://localhost:3000",
-  secret: "schema-generation-only-not-a-secret",
+  secret: crypto.randomUUID(),
   sendEmail: async () => {},
 });

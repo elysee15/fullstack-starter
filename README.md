@@ -22,13 +22,13 @@ Requires Node 26, Bun 1.4, Docker, and [hk](https://hk.jdx.dev) for git hooks (`
 
 ```sh
 bun install
-cp .env.example .env     # then set AUTH_SECRET: openssl rand -base64 32
+cp .env.example .env     # then set POSTGRES_PASSWORD and AUTH_SECRET, as explained in the file
 bun run db:up            # local Postgres
 bun run db:migrate
 bun dev                  # web on http://localhost:3000, and Expo
 ```
 
-Port 5432 already taken? Change `POSTGRES_PORT` and the port in `DATABASE_URL`.
+Port 5432 already taken? Change `POSTGRES_PORT` in `.env`.
 
 In development the mobile app calls port 3000 of the machine running Metro. For any other build, set
 `EXPO_PUBLIC_API_URL`.
